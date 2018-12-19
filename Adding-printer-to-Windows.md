@@ -1,5 +1,3 @@
-<h1> Adding printer to Windows </h1>
-
 <h3> 1, Open windows explorer </h3>
 
 <h3> 2, Type in the following in the address field: \\\ip-adress </h3>
