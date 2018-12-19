@@ -3,7 +3,7 @@ This wiki describes the setup of the CUPS print server. The print server can be 
 
 
 <br><br><h2>Status on Wiki:</h2>
-Code: In progress
-<br>Guide for windows: Done
-<br>Guide for linux: Not started
-<br>Disclamer: Done
+**Code:** _In progress_
+<br>**Guide for windows:** _Done_
+<br>**Guide for linux:** _Not started_
+<br>**Disclamer:** _Done_
